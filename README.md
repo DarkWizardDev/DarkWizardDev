@@ -75,8 +75,8 @@ Permission granted. ⚡
       <img src="https://img.shields.io/badge/status-awakening-a855f7?style=flat-square" alt="Status: awakening"/>
     </td>
     <td align="center" width="33%">
-      <h3>🗓️ Nykteric Planner</h3>
-      <sub>Daily planner SaaS in Italian<br/>Next.js · Supabase · Stripe</sub><br/><br/>
+      <h3>🗓️ ▓▓▓▓▓▓ Planner</h3>
+      <sub>Daily planner SaaS in Italian<br/>Next.js · Supabase · Stripe<br/><i>True name sealed until launch</i></sub><br/><br/>
       <img src="https://img.shields.io/badge/🔒-private_beta-4c1d95?style=flat-square" alt="Private beta"/>
     </td>
     <td align="center" width="33%">
